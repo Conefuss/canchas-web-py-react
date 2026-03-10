@@ -1,0 +1,27 @@
+nav {   
+    display: flex;
+    justify-content: center;
+    background-color: gray;
+}
+
+.michicanchas{
+    background-color: var(--bs-orange);
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.navbar-brand{
+    margin: 0 !important;
+    padding: 3px;
+
+}
+
+h3{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+Link{
+    color: white;
+}

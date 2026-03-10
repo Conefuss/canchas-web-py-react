@@ -1,0 +1,43 @@
+.contenedor{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+button{
+    color: white !important;
+}
+
+.boton{
+    margin-top: 3%;    
+    color: white !important;
+}
+
+table{
+    border-collapse: collapse;
+    border: 5px, white, solid;
+}
+
+.table-bordered{
+    width: 50%;
+}
+
+.border-primary{
+    border-color: var(--bs-orange) !important;    
+}
+
+.row{
+    width: 50%;
+}
+
+th, td{
+    border: 1px, white, solid;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    font-size: larger;
+}

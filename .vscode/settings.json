@@ -1,0 +1,7 @@
+{
+    "python.analysis.extraPaths": [
+        "./Py/domain/model",
+        "./Py/api/Models",
+        "./Py/api/endpoints"
+    ]
+}
